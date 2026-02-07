@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><style>
+    #light-icon {
+      display: inline;
+    }
+    #dark-icon {
+      display: none;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      #light-icon {
+        display: none;
+      }
+      #dark-icon {
+        display: inline;
+      }
+    }
+  </style><g id="light-icon"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g><g transform="matrix(15.873015873015873,0,0,15.873015873015873,0,0)"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="63" height="63"><svg viewBox="0 0 63 63" xmlns="http://www.w3.org/2000/svg">
+  <!-- Middle section of R in black -->
+  <path d="M42.27 30.22c-.68 1.97-2.91 3.9-6.13 2.78l-.77-.27-7.18-2.49 1.35-3.87 1.82-5.25 7.87 2.74c3.26 1.13 3.75 4.21 3.05 6.37Z" fill="#000000"></path>
+  <!-- Bottom Left Section of Circle Outline -->
+  <path d="M39.29 61.8c-2.52.65-5.17 1-7.89 1C14.06 62.8 0 48.74 0 31.39c0-1.44.1-2.85.29-4.23l18.88 6.56L15.6 44l6.97 2.42 3.57-10.28 3.39 1.18 1.66.57 4.43 13.06 3.68 10.84Z" fill="#2ab673"></path>
+  <!-- Top Left Section of Circle Outline -->
+  <path d="m30.88 0-4.42 12.71-3.15 9.08-2.1 6.03-19.47-6.77C5.96 8.95 17.39.22 30.88 0" fill="#2ab673"></path>
+  <!-- Right Section of Circle Outline -->
+  <path d="M62.8 31.39c0 12.14-6.89 22.67-16.97 27.89l-2.31-6.18-4.98-13.35c6.73-.07 9.2-3.27 10.65-7.32 1.91-5.5-.36-11.94-7.91-14.57-2.68-.93-5.27-1.83-7.87-2.73L38.42.78C52.38 3.97 62.8 16.46 62.8 31.39" fill="#2ab673"></path>
+</svg></svg></g></g></svg></g><g id="dark-icon"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g clip-path="url(#SvgjsClipPath1123)"><rect width="1000" height="1000" fill="#ffffff"></rect><g transform="matrix(15.873015873015873,0,0,15.873015873015873,0,0)"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="63" height="63"><svg viewBox="0 0 63 63" xmlns="http://www.w3.org/2000/svg">
+  <!-- Middle section of R in black -->
+  <path d="M42.27 30.22c-.68 1.97-2.91 3.9-6.13 2.78l-.77-.27-7.18-2.49 1.35-3.87 1.82-5.25 7.87 2.74c3.26 1.13 3.75 4.21 3.05 6.37Z" fill="#000000"></path>
+  <!-- Bottom Left Section of Circle Outline -->
+  <path d="M39.29 61.8c-2.52.65-5.17 1-7.89 1C14.06 62.8 0 48.74 0 31.39c0-1.44.1-2.85.29-4.23l18.88 6.56L15.6 44l6.97 2.42 3.57-10.28 3.39 1.18 1.66.57 4.43 13.06 3.68 10.84Z" fill="#2ab673"></path>
+  <!-- Top Left Section of Circle Outline -->
+  <path d="m30.88 0-4.42 12.71-3.15 9.08-2.1 6.03-19.47-6.77C5.96 8.95 17.39.22 30.88 0" fill="#2ab673"></path>
+  <!-- Right Section of Circle Outline -->
+  <path d="M62.8 31.39c0 12.14-6.89 22.67-16.97 27.89l-2.31-6.18-4.98-13.35c6.73-.07 9.2-3.27 10.65-7.32 1.91-5.5-.36-11.94-7.91-14.57-2.68-.93-5.27-1.83-7.87-2.73L38.42.78C52.38 3.97 62.8 16.46 62.8 31.39" fill="#2ab673"></path>
+</svg></svg></g></g><defs><clipPath id="SvgjsClipPath1123"><rect width="1000" height="1000" x="0" y="0" rx="500" ry="500"></rect></clipPath></defs></svg></g></svg>
