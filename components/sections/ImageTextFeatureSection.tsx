@@ -3,6 +3,7 @@
 import { Button, Card, Chip } from "@heroui/react";
 import { cn } from "@heroui/react";
 import { FeatureSection } from "@/lib/types";
+import Link from "next/link";
 
 export function ImageTextFeatureSection({
   title,
@@ -10,7 +11,8 @@ export function ImageTextFeatureSection({
   imageSrc,
   orientation = "left",
   badge,
-  ctaText
+  ctaText,
+  ctaLink
 }: FeatureSection) {
 
   // Orientation determines image/text layout for 'zig-zig' effect down page
@@ -64,15 +66,17 @@ export function ImageTextFeatureSection({
                   </p>
                 </div>
 
-                {ctaText && (
-                  <div className="pt-2">
-                    <Button
-                      className="bg-rvs-green text-white font-bold px-8 shadow-lg shadow-green-500/20 rounded-full"
-                      size="lg"
-                    >
-                      {ctaText}
-                    </Button>
-                  </div>
+                {(ctaText && ctaLink) && (
+                  <Link href={ctaLink}>
+                    <div className="pt-2">
+                      <Button
+                        className="bg-rvs-green text-white font-bold px-8 shadow-lg shadow-green-500/20 rounded-full"
+                        size="lg"
+                      >
+                        {ctaText}
+                      </Button>
+                    </div>
+                  </Link>
                 )}
               </Card.Content>
             </Card>

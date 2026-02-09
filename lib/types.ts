@@ -35,6 +35,7 @@ export interface PageContent {
   introTitle?: string;
   introDescription?: string;
   introCta?: string;
+  introLink?: string;
 
   // Home Page Grids
   homeChallenges?: GridItem[];    

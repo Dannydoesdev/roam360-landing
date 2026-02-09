@@ -2,6 +2,7 @@ import { FeatureGrid } from "@/components/sections/FeatureGrid";
 import { IndustryGrid } from "@/components/sections/IndustryGrid";
 import { siteContent } from "@/lib/data";
 import { Button } from "@heroui/react";
+import Link from "next/link";
 
 export default function Home() {
   const { home } = siteContent;
@@ -19,9 +20,11 @@ export default function Home() {
               {home.subtitle}
             </p>
             <div className="flex gap-4">
-              <Button className="bg-rvs-green text-white px-10 py-6 text-lg font-bold">
-                Contact Us
-              </Button>
+              <Link href="/contact">
+                <Button className="bg-rvs-green text-white px-10 py-6 text-lg font-bold">
+                  Contact Us
+                </Button>
+              </Link>
             </div>
           </div>
         </div>
@@ -62,7 +65,9 @@ export default function Home() {
       {/* Footer CTA */}
       <section className="py-20 border-t container mx-auto text-center">
         <h2 className="text-3xl font-bold mb-6">Take control of your fleet today.</h2>
-        <Button className="bg-rvs-green text-white font-bold rounded-full" size="lg">Contact Us</Button>
+        <Link href="/contact">
+          <Button className="bg-rvs-green text-white font-bold rounded-full" size="lg">Contact Us</Button>
+        </Link>
       </section>
     </main>
   );

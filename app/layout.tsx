@@ -3,6 +3,7 @@ import { Poppins } from "next/font/google";
 import "./globals.css";
 import { SiteFooter } from "@/components/layout/Footer";
 import { SiteNavbar } from "@/components/layout/Navbar";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "ROAM360 Telematics",
@@ -34,6 +35,7 @@ export default function RootLayout({
         <SiteNavbar />
         {children}
         <SiteFooter />
+        <Analytics />
       </body>
     </html>
   );

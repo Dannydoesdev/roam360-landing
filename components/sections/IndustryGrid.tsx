@@ -25,7 +25,9 @@ export function IndustryGrid() {
             <Link key={idx} href={item.href}>
               <Card className="h-64 group relative border-none overflow-hidden">
                 <div className="absolute inset-0 bg-gray-800">
-                  <Image src={item.img} alt={item.title} fill className="object-cover opacity-60 group-hover:opacity-40 transition-opacity" />
+                  <Image src={item.img} alt={item.title} fill
+                    sizes="(max-width: 768px) 90vw, 33vw"
+                    className="object-cover opacity-60 group-hover:opacity-40 transition-opacity" />
                 </div>
 
                 <div className="absolute inset-0 flex flex-col items-center justify-center p-6 z-10">
