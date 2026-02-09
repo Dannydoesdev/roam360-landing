@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
+import { Poppins } from "next/font/google";
 import "./globals.css";
+import { SiteFooter } from "@/components/layout/Footer";
+import { SiteNavbar } from "@/components/layout/Navbar";
 
 export const metadata: Metadata = {
   title: "ROAM360 Telematics",
@@ -12,16 +15,25 @@ export const metadata: Metadata = {
   manifest: "/favicon/manifest.json"
 }
 
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700", "800"],
+  variable: "--font-poppins",
+  display: "swap",
+});
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+
   return (
     <html lang="en">
-      <meta name="apple-mobile-web-app-title" content="Roam360" />
-      <body>
+      <body className={`${poppins.variable} antialiased`}>
+        <SiteNavbar />
         {children}
+        <SiteFooter />
       </body>
     </html>
   );

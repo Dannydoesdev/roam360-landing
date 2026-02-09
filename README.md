@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+# Roam360 Landing Page (PoC)
+
+This is a Proof of Concept (POC) for a version version of the current Roam360 landing page using Next.js instead of Wix.
+
+The goal was to re-create a like-for-like version of the existing site using the Roam360 frontend stack, with an architecture that can grow with the product. 
+
+_Note: Speed was a factor in some decisions as this was a weekend project, but the results are a reasonably solid, responsive, and maintainable landing page that can be iterated on and expanded as needed._
+
+
+## The Stack 
+
+*   **Framework:** Next.js 16 (App Router)
+*   **Styling:** Tailwind CSS v4
+*   **UI Library:** HeroUI v3 (Beta)
+*   **Typography:** Poppins (Taken from existing site)
+
+## Architecture
+
+Note: The below decisions were made based on the existing pattern and structure of the site, these can be iterated on as content and design evolves.
+
+### 1. The "Data-as-CMS" Pattern
+Instead of hardcoding each page's text in separate files, the content is decoupled from the code.
+
+*   **The Brain:** `lib/data.ts` acts as a lightweight, internal CMS.
+*   **The Benefit:** To add a new Industry Vertical (e.g., "Mining"), you can add a data entry to this file instead of creating a new page, and the application generates the route, SEO metadata, and layout automatically.
+
+### 2. Composable "Zig-Zag" Sections
+Rather than building unique layouts for every single feature page (GPS, Video, Waste), I implemented a reusable **Zig-Zag Component**.
+
+*   This component accepts an `orientation` prop (`left` or `right`) to create visual rhythm.
+*   It ensures that no matter how much content we add, the spacing, typography, and mobile responsiveness remain perfect and on-brand.
+
+### 3. Dynamic Routing
+The site uses Next.js Dynamic Routes (`/app/features/[slug]/page.tsx`).
+*   Visiting `/features/gps-tracking` or `/features/video-playback` renders the same template, populated with different data and sections based on the shape of the data in `lib/data.ts`.
+*   This allows us to maintain 1 template file instead of 12+ individual pages.
+
+## Design System & Theming
+
+*   **Semantic Colors:** The theme colours are taken from the existing site and configured using native CSS variables (`--color-rvs-green`), which are then referenced in Tailwind's config.
+*   **Typography:** Using the Poppins variable font as found in the existing landing site.
 
 ## Getting Started
 
-First, run the development server:
+First, install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Next Steps
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1.  **Finish implementing the CMS data and structure**: Bring remaining content in, consider flexibility of current implementation and adjust as needed. 
+2.  **Headless CMS:** Eventually, `lib/data.ts` could be replaced by a fetch call to a CMS (Sanity/Contentful) to allow non-devs to edit content.
+3.  **SEO & Performance:** Add metadata, optimise images, and ensure Lighthouse scores are suitable for production.
