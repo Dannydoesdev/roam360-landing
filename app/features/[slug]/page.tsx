@@ -4,6 +4,7 @@ import { ImageTextFeatureSection } from '@/components/sections/ImageTextFeatureS
 import { FeatureGrid } from '@/components/sections/FeatureGrid';
 import { Button } from '@heroui/react';
 import Image from 'next/image';
+import Link from 'next/link';
 
 export async function generateStaticParams() {
   const slugs = Object.keys(siteContent).filter((key) => key !== 'home');
@@ -54,13 +55,15 @@ export default async function DynamicPage({ params }: PageProps) {
           <p className='text-xl text-gray-600 leading-relaxed mb-10'>
             {data.introDescription}
           </p>
-          {data.introCta && (
+          {(data.introCta && data.introLink) && (
+            <Link href={data.introLink}>
             <Button
               className='bg-rvs-green text-white font-bold px-8 rounded-full'
               size='lg'
             >
               {data.introCta}
-            </Button>
+              </Button>
+              </Link>
           )}
         </section>
       )}
@@ -87,9 +90,11 @@ export default async function DynamicPage({ params }: PageProps) {
           <h2 className='text-3xl font-bold mb-6'>
             Take control of your {data.title}
           </h2>
+          <Link href="/contact">
           <Button size='lg' className='bg-rvs-dark text-white font-medium'>
-            Contact Sales
-          </Button>
+            Contact Us
+            </Button>
+          </Link>
         </div>
       </section>
     </main>

@@ -62,7 +62,7 @@ export const siteContent: Record<string, PageContent> = {
           'Analyse road defect data collected from vehicles to identify problematic areas and improve road safety and maintenance planning.',
         icon: 'radar',
         ctaText: 'Explore',
-        ctaLink: '/features/ai-road-mapping',
+        ctaLink: '/features/ai-road-defect-mapping',
       },
     ],
     //         icon: 'construction',
@@ -120,6 +120,7 @@ export const siteContent: Record<string, PageContent> = {
     introDescription:
       'GPS tracking provides both real-time and historical location data, enabling you to monitor your fleet of vehicles or assets with precision.',
     introCta: 'Contact Us',
+    introLink: '/contact',
 
     features: [
       {
@@ -147,6 +148,7 @@ export const siteContent: Record<string, PageContent> = {
     introDescription:
       'Video Playback allows you to remotely access and manage video footage with ease. Whether you need to watch live feeds or retrieve historical data, this feature ensures seamless monitoring.',
     introCta: 'Contact Us',
+    introLink: '/contact',
     features: [
       {
         title: 'Real-Time & Remote Video Access',
@@ -174,6 +176,7 @@ export const siteContent: Record<string, PageContent> = {
     introDescription:
       'Device events provide real-time insights into platform or device-generated activities, allowing users to monitor key events such as harsh braking, speed alerts, and ignition status.',
     introCta: 'Contact Us',
+    introLink: '/contact',
     features: [
       {
         title: 'Real-Time Monitoring & Safety Oversight',
@@ -201,6 +204,7 @@ export const siteContent: Record<string, PageContent> = {
     introDescription:
       'Reporting in the platform provides users with valuable insights by compiling key information such as events and GPS data into comprehensive reports.',
     introCta: 'Contact Us',
+    introLink: '/contact',
     features: [
       {
         title: 'Comprehensive Insights',
@@ -228,6 +232,7 @@ export const siteContent: Record<string, PageContent> = {
     introDescription:
       'AI Road Defect Mapping provides a comprehensive view of road defect data collected from vehicles, enabling AI-driven analysis of road conditions.',
     introCta: 'Contact Us',
+    introLink: '/contact',
     features: [
       {
         title: 'Enhanced Road Safety & Navigation',
@@ -257,7 +262,8 @@ export const siteContent: Record<string, PageContent> = {
       'Optimise Routes, Reduce Costs, and Gain Full Fleet Visibility.',
     introDescription:
       'Managing a diverse fleet of waste collection trucks requires precise tracking and monitoring.',
-    introCta: 'Get Started',
+    introCta: 'Contact us',
+    introLink: '/contact',
 
     industryChallenges: [
       {
@@ -289,7 +295,8 @@ export const siteContent: Record<string, PageContent> = {
         imageSrc: '/images/waste-map.avif',
         orientation: 'left',
         badge: 'Optimisation',
-        ctaText: 'Learn More', // Industry pages have buttons here
+        ctaText: 'Contact Us',
+        ctaLink: '/contact',
       },
       {
         title: 'Incident Verification',
@@ -298,7 +305,8 @@ export const siteContent: Record<string, PageContent> = {
         imageSrc: '/images/waste-cam.avif',
         orientation: 'right',
         badge: 'Video Evidence',
-        ctaText: 'Learn More',
+        ctaText: 'Contact Us',
+        ctaLink: '/contact',
       },
     ],
   },
@@ -336,7 +344,8 @@ export const siteContent: Record<string, PageContent> = {
         imageSrc: '/images/forklift-map.jpg',
         orientation: 'left',
         badge: 'Tracking',
-        ctaText: 'Explore',
+        ctaText: 'Contact Us',
+        ctaLink: '/contact',
       },
       {
         title: 'Incident Verification',
@@ -345,7 +354,8 @@ export const siteContent: Record<string, PageContent> = {
         imageSrc: '/images/forklift-cam.jpg',
         orientation: 'right',
         badge: 'Safety',
-        ctaText: 'Explore',
+        ctaText: 'Contact Us',
+        ctaLink: '/contact',
       },
       {
         title: 'Instant Alerts for Unsafe Operations',
@@ -354,7 +364,8 @@ export const siteContent: Record<string, PageContent> = {
         imageSrc: '/images/forklift-alert.jpg',
         orientation: 'left',
         badge: 'Alerts',
-        ctaText: 'Explore',
+        ctaText: 'Contact Us',
+        ctaLink: '/contact',
       },
     ],
   },
@@ -393,7 +404,8 @@ export const siteContent: Record<string, PageContent> = {
         imageSrc: '/images/light-fleet-map.jpg',
         orientation: 'left',
         badge: 'GPS',
-        ctaText: 'Explore',
+        ctaText: 'Contact Us',
+        ctaLink: '/contact',
       },
       {
         title: 'Remote Dashcam Access',
@@ -402,7 +414,8 @@ export const siteContent: Record<string, PageContent> = {
         imageSrc: '/images/light-fleet-cam.jpg',
         orientation: 'right',
         badge: 'Dashcam',
-        ctaText: 'Explore',
+        ctaText: 'Contact Us',
+        ctaLink: '/contact',
       },
       {
         title: 'Immediate Risk Detection',
@@ -411,7 +424,8 @@ export const siteContent: Record<string, PageContent> = {
         imageSrc: '/images/light-fleet-alert.jpg',
         orientation: 'left',
         badge: 'Safety',
-        ctaText: 'Explore',
+        ctaText: 'Contact Us',
+        ctaLink: '/contact',
       },
     ],
   },
